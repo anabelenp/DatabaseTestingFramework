@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="DatabaseTestingSuite" parallel="methods" thread-count="4">
+    <test name="PostgreSQLTests">
+        <classes>
+            <class name="com.testing.framework.PostgreSQLUserTest"/>
+            <class name="com.testing.framework.ParallelExecutionTest"/>
+        </classes>
+    </test>
+    
+    <test name="MySQLTests">
+        <classes>
+            <class name="com.testing.framework.MySQLUserTest"/>
+        </classes>
+    </test>
+    
+    <test name="IntegrationTests">
+        <classes>
+            <class name="com.testing.framework.MicroserviceIntegrationTest"/>
+        </classes>
+    </test>
+</suite>

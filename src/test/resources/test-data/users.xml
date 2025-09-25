@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+    <users id="1" name="Test User" email="test@example.com"/>
+    <users id="2" name="Another User" email="another@example.com"/>
+</dataset>
